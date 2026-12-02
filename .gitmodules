@@ -1,0 +1,6 @@
+[submodule "client-side"]
+	path = client-side
+	url = https://github.com/junayedhasan302/Assignment-8-client.git
+[submodule "server-side"]
+	path = server-side
+	url = https://github.com/junayedhasan302/Assignment-8-server.git
